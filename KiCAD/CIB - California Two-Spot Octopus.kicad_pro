@@ -477,7 +477,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "CIB - Flapjack Octopus.kicad_pro",
+    "filename": "CIB - California Two-Spot Octopus.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -861,8 +861,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "CIB - Flapjack Octopus.kicad_sch",
-        "name": "CIB - Flapjack Octopus",
+        "filename": "CIB - California Two-Spot Octopus.kicad_sch",
+        "name": "CIB - California Two-Spot Octopus",
         "uuid": "826ffc68-668b-412d-8cba-aeb11a315a8a"
       }
     ],
@@ -872,7 +872,7 @@
   "sheets": [
     [
       "826ffc68-668b-412d-8cba-aeb11a315a8a",
-      "CIB - Flapjack Octopus"
+      "CIB - California Two-Spot Octopus"
     ],
     [
       "2ac32372-22e9-4c76-8d16-29d3e6ea92f6",

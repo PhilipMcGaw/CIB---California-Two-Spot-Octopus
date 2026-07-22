@@ -993,7 +993,7 @@
 			(uuid "abffd8e6-7834-4d0e-9e1a-a11545802f00")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/2ac32372-22e9-4c76-8d16-29d3e6ea92f6"
 					(reference "#PWR097")
 					(unit 1)
@@ -1095,7 +1095,7 @@
 			(uuid "e8ee90a5-670e-4cc4-b516-bc745e1437e5")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/2ac32372-22e9-4c76-8d16-29d3e6ea92f6"
 					(reference "R1a4")
 					(unit 1)
@@ -1197,7 +1197,7 @@
 			(uuid "94ae160a-dae9-42f9-b25f-ef3c05e97152")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/2ac32372-22e9-4c76-8d16-29d3e6ea92f6"
 					(reference "JP6")
 					(unit 1)
@@ -1299,7 +1299,7 @@
 			(uuid "0e2b713b-42cd-4db6-b3e8-f493b4a39e68")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/2ac32372-22e9-4c76-8d16-29d3e6ea92f6"
 					(reference "R1b4")
 					(unit 1)
@@ -1401,7 +1401,7 @@
 			(uuid "06353fbb-57bb-477d-a607-5c0f48363d76")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/2ac32372-22e9-4c76-8d16-29d3e6ea92f6"
 					(reference "R1a3")
 					(unit 1)
@@ -1503,7 +1503,7 @@
 			(uuid "4e49f4f4-32ea-47a9-8094-4f9a2a980f55")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/2ac32372-22e9-4c76-8d16-29d3e6ea92f6"
 					(reference "JP7")
 					(unit 1)
@@ -1605,7 +1605,7 @@
 			(uuid "1141c7d9-8261-4d38-ada0-8245cf67c6fe")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/2ac32372-22e9-4c76-8d16-29d3e6ea92f6"
 					(reference "R1b3")
 					(unit 1)

@@ -1505,7 +1505,7 @@
 			(uuid "59cef5cc-c3ce-4c89-aa45-69995b07f461")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/108a7879-cd70-462d-831d-c59d7a1dad33"
 					(reference "D22")
 					(unit 1)
@@ -1632,7 +1632,7 @@
 			(uuid "7381fa98-a6ed-4237-8334-e38e5664bf64")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/108a7879-cd70-462d-831d-c59d7a1dad33"
 					(reference "U2")
 					(unit 4)
@@ -1721,7 +1721,7 @@
 			(uuid "3b2c4178-29d1-4b02-84ad-eb5c8045abcd")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/108a7879-cd70-462d-831d-c59d7a1dad33"
 					(reference "#PWR054")
 					(unit 1)
@@ -1812,7 +1812,7 @@
 			(uuid "e3a625fe-a288-4557-b977-d88377f6a24b")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/108a7879-cd70-462d-831d-c59d7a1dad33"
 					(reference "R19")
 					(unit 1)
@@ -1903,7 +1903,7 @@
 			(uuid "9571faf0-eee8-4175-bde3-3f5361b60a8f")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/108a7879-cd70-462d-831d-c59d7a1dad33"
 					(reference "R7")
 					(unit 1)
@@ -2030,7 +2030,7 @@
 			(uuid "501ed6a8-f0cb-4f6d-b02f-27bf56ba6c17")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/108a7879-cd70-462d-831d-c59d7a1dad33"
 					(reference "U2")
 					(unit 1)
@@ -2161,7 +2161,7 @@
 			(uuid "298fe260-9d02-4597-a554-4f6e4b5a6552")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/108a7879-cd70-462d-831d-c59d7a1dad33"
 					(reference "U4")
 					(unit 7)
@@ -2252,7 +2252,7 @@
 			(uuid "38bf91c6-2844-405b-826d-52ed8fa0d8e7")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/108a7879-cd70-462d-831d-c59d7a1dad33"
 					(reference "D16")
 					(unit 1)
@@ -2343,7 +2343,7 @@
 			(uuid "ff7dd7d3-f40b-4ddc-8ac5-09fb33416d02")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/108a7879-cd70-462d-831d-c59d7a1dad33"
 					(reference "R13")
 					(unit 1)
@@ -2434,7 +2434,7 @@
 			(uuid "0cd5115d-e4a9-44b4-a923-cf1c38d8f790")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/108a7879-cd70-462d-831d-c59d7a1dad33"
 					(reference "R22")
 					(unit 1)
@@ -2561,7 +2561,7 @@
 			(uuid "25716632-ccd2-4219-9207-67af116fc816")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/108a7879-cd70-462d-831d-c59d7a1dad33"
 					(reference "U2")
 					(unit 2)
@@ -2688,7 +2688,7 @@
 			(uuid "5f12fc75-b282-4aa2-b19d-ee915a78ba0a")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/108a7879-cd70-462d-831d-c59d7a1dad33"
 					(reference "U2")
 					(unit 5)
@@ -2815,7 +2815,7 @@
 			(uuid "479cd535-6cb6-4bbe-95a5-918b9319f6fc")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/108a7879-cd70-462d-831d-c59d7a1dad33"
 					(reference "U2")
 					(unit 6)
@@ -2906,7 +2906,7 @@
 			(uuid "b89a6da8-209b-4ea6-880e-132ae4777335")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/108a7879-cd70-462d-831d-c59d7a1dad33"
 					(reference "D7")
 					(unit 1)
@@ -2995,7 +2995,7 @@
 			(uuid "75e2c4b7-58fd-4eb2-8972-f02ef4a8b62b")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/108a7879-cd70-462d-831d-c59d7a1dad33"
 					(reference "#PWR056")
 					(unit 1)
@@ -3086,7 +3086,7 @@
 			(uuid "b82d8f8d-8e1c-4a37-a940-0ade783c4f06")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/108a7879-cd70-462d-831d-c59d7a1dad33"
 					(reference "R16")
 					(unit 1)
@@ -3177,7 +3177,7 @@
 			(uuid "4cebcbf6-503d-43c6-9e15-baa2b259c8bf")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/108a7879-cd70-462d-831d-c59d7a1dad33"
 					(reference "D10")
 					(unit 1)
@@ -3268,7 +3268,7 @@
 			(uuid "06a424cc-8385-450e-856c-0679c06b60be")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/108a7879-cd70-462d-831d-c59d7a1dad33"
 					(reference "D19")
 					(unit 1)
@@ -3359,7 +3359,7 @@
 			(uuid "ee097085-851f-47a8-8cea-a6dfad34b5e4")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/108a7879-cd70-462d-831d-c59d7a1dad33"
 					(reference "R10")
 					(unit 1)
@@ -3486,7 +3486,7 @@
 			(uuid "e051aef1-f0d7-424a-b047-4c353537ca71")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/108a7879-cd70-462d-831d-c59d7a1dad33"
 					(reference "U2")
 					(unit 3)
@@ -3577,7 +3577,7 @@
 			(uuid "6114425e-fecd-4bbb-9714-72db7e4b23e6")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/108a7879-cd70-462d-831d-c59d7a1dad33"
 					(reference "D13")
 					(unit 1)
@@ -3666,7 +3666,7 @@
 			(uuid "a1f27b14-19cd-4ae9-9004-4d9f3d6320f6")
 		)
 		(instances
-			(project "CIB - Flapjack Octopus"
+			(project "CIB - California Two-Spot Octopus"
 				(path "/826ffc68-668b-412d-8cba-aeb11a315a8a/108a7879-cd70-462d-831d-c59d7a1dad33"
 					(reference "#PWR055")
 					(unit 1)
