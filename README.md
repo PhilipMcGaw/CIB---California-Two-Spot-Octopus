@@ -22,7 +22,7 @@ Breakout board for Labjack U3 HV
 
 ### California Two-Spot Octopus -- Labjack U3 HV Breakout
 
-This is a breakout PCB for a Labjack T7, with 2.5 mm pitch screw headers to allow for quick wiring to the breakout PCB.
+This is a breakout PCB for a Labjack U3 HV, with 2.5 mm pitch screw headers to allow for quick wiring to the breakout PCB.
 
   * Digital IO ports are 5 V tolerant, there is no additional protection on the PCB.
   * Digital IO on ports C, E, F and M each have an LED that illuminates when 5V DC is applied
